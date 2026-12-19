@@ -61,6 +61,8 @@ mark.draw{background:linear-gradient(color-mix(in srgb,var(--a) 45%,transparent)
 
 header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
+.wm{display:inline-flex;flex-direction:column;font-family:"Montserrat",var(--bf),sans-serif;font-weight:500;font-size:19px;line-height:1.02;letter-spacing:.07em;text-transform:uppercase}.wm b{font-weight:500;display:block;white-space:nowrap}.wm b:first-child{color:#3f7fa9}.wm b:last-child{color:#0f1f2f}.wm i{font-style:normal;font-weight:400;color:#6fa0c2;margin-left:.35em;font-size:.92em}.wm.wmw b,.wm.wmw b:first-child,.wm.wmw b:last-child{color:#fff}.wm.wmw i{color:rgba(255,255,255,.7)}
+@media(max-width:640px){.wm{font-size:15px}}
 .logo{display:flex;align-items:center;text-decoration:none;flex:0 1 auto}
 .logo img{height:42px;width:auto;max-width:240px;object-fit:contain}
 header.dk{background:color-mix(in srgb,var(--dark) 90%,transparent);border-bottom-color:rgba(255,255,255,.1)}
